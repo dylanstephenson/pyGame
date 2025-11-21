@@ -4,7 +4,7 @@ I created a flappy Bird type game using pyGame. The theme is more trippy, as I t
 
 The purpose behind making this game is I am passionate about video games and have always wanted to make a simple game like this. I have so much instrumental music that I thought it would be fun to make a trippy looking game based off of one of my songs, and then play that song in the background. I also wanted to get back into the habit of writing python code as I haven't for about a year now.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/x9XhszUrZIQ)
 
 # Development Environment
 
